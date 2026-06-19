@@ -1,0 +1,7 @@
+# Core dependencies
+playwright==1.41.0
+python-telegram-bot==20.7
+python-dotenv==1.0.0
+
+# Optional but recommended
+aiohttp==3.9.1
